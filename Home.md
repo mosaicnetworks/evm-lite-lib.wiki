@@ -1,1 +1,1 @@
-Welcome to the evm-lite-lib wiki!
+Welcome to the EVM-Lite library wiki!
